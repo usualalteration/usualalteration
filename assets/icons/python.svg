@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" width="100" height="120" role="img" aria-label="Python">
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#39ff14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><path d="M50 18H42C34 18 34 25 34 30V38H58V44H30C22 44 20 50 20 58C20 66 24 70 30 70H36V62C36 56 40 54 46 54H58C64 54 66 50 66 44V30C66 22 60 18 50 18Z"/><path d="M50 78H58C66 78 66 71 66 66V58H42V52H70C78 52 80 46 80 38C80 30 76 26 70 26H64V34C64 40 60 42 54 42"/><circle cx="44" cy="28" r="2.5"/><circle cx="56" cy="68" r="2.5"/></g>
+<text x="50" y="108" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" fill="#39ff14" opacity="0.9">Python</text>
+</svg>
