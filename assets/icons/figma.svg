@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" width="100" height="120" role="img" aria-label="Figma">
-<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g fill="none" stroke="#ff3df2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><path d="M50 16H40A10 10 0 0 0 40 36H50Z"/><path d="M50 16H60A10 10 0 0 1 60 36H50Z"/><path d="M50 36H40A10 10 0 0 0 40 56H50Z"/><circle cx="60" cy="46" r="10"/><path d="M50 56H40A10 10 0 1 0 50 66Z"/></g>
-<text x="50" y="108" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" fill="#ff3df2" opacity="0.9">Figma</text>
-</svg>

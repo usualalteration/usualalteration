@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" width="100" height="120" role="img" aria-label="Sudoku">
-<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g fill="none" stroke="#39ff14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)"><rect x="18" y="18" width="64" height="64" rx="6"/><path d="M39 18V82M61 18V82M18 39H82M18 61H82"/><path d="M26 30L29 27V34"/><path d="M68 70H74L68 76H74"/><circle cx="50" cy="50" r="4"/></g>
-<text x="50" y="108" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" fill="#39ff14" opacity="0.9">Sudoku</text>
-</svg>
