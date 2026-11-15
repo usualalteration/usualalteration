@@ -4,35 +4,32 @@
 
 <h3>Creative Technologist</h3>
 
-<p><i>
-I’ll keep you from becoming stateless, like a serverless action.<br>
-I’ll separate your thoughts from those who want to steal them, isolating them like Docker containers, and keeping them safe, like in Kubernetes.<br>
-I’ll open new horizons for you, like Milvus, and the memory of who you are will be kept safe, like in S3.<br>
-And the weight of your mistakes will fade away with time, as if they had been saved in Redis.
-</i></p>
+<h4>BUILD LOG</h4>
+» <i>CONSTRUCTING <b>usualalteration</b></i>
+<br>
+<br>
+» Wired COLORS into the world.<br>
+» Wired EMPATHY into the algorithm.<br>
+» Wired CURIOSITY into the unknown.<br>
+» Wired FORCE into creativity.<br>
+» Wired CHAOS into the system.<br>
+» Wired IMAGINATION into reality.<br>
+» Wired PURPOSE into the pixels.<br>
+» Wired FREEDOM into the framework.<br>
+» Wired HUMANITY into the code.<br>
+» Wired INTELLIGENCE into the interface.<br>
+» Wired MAGIC into the mundane.<br>
+» Wired VISION into every pixel.<br>
+» Wired LOGIC into the impossible.<br>
+» Wired PERSONALITY into the product.<br>
+» Wired SPEED into the workflow.<br>
+» Wired IDEAS into existence.<br>
+» Wired POSSIBILITY into every line.<br>
+» Wired REBELLION into the routine.<br>
+» Wired GLITCHES into the ordinary.<br>
+» Wired POWER into the powerless.<br>
+» Wired DREAMS into the machine.<br>
+<br>
+» Adding small <b>ALTERATIONS</b> in every day, as <b>USUAL</b>.<br>
+<h4>BUILD COMPLETE.</h4>
 
-<h3>Coding Skills</h3>
-<ul>
-  <li>Svelte</li>
-  <li>React</li>
-  <li>TypeScript</li>
-  <li>Python</li>
-</ul>
-
-<h3>Prototyping & Graphics</h3>
-<ul>
-  <li>Figma</li>
-  <li>Adobe Illustrator</li>
-  <li>Adobe Photoshop</li>
-  <li>Adobe InDesign</li>
-  <li>Procreate</li>
-</ul>
-
-<h3>Hobbies</h3>
-<ul>
-  <li>Painting</li>
-  <li>Embroidery</li>
-  <li>Sudoku</li>
-</ul>
-
-</div>
