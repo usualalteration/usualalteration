@@ -3,7 +3,9 @@
 # Nicoletta Alba
 
 <h3>Creative Technologist</h3>
-
+<p align="left">
+  <img src="usualalteration.gif" alt="usualalteration" width="60%">
+</p>
 <h4>BUILD LOG</h4>
 » <i>CONSTRUCTING <b>usualalteration</b></i>
 <br>
